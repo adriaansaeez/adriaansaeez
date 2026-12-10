@@ -8,6 +8,9 @@ I'm passionate about building scalable software, AI-powered products, and cloud-
 
 ## 🚀 Main Projects
 
+### [denuncias-cli](https://github.com/adriaansaeez/denuncias-cli)
+JSON-first CLI that lets AI agents prepare and file police reports in the Spanish National Police's Oficina Virtual (unofficial). It covers **16 report types**, reads each questionnaire live from the site, and keeps the human in the loop for login and signing, so any agent harness can turn a user's description into a ready-to-file report. Open source. `Python` `CLI` `AI Agents` `JSON`
+
 ### [VerifyLive](https://github.com/adriaansaeez/verifylive)
 Live fact-checking for Spanish speech: transcribes a debate, rally or interview **in your own browser** with WebGPU, searches the press and official sources, and shows in real time what is backed, what is missing context and what simply cannot be checked. Every verdict ships with the sources it was taken from, and the audio never leaves your machine. `Next.js` `WebGPU` `TypeSafe Jev` `SearXNG`
 
